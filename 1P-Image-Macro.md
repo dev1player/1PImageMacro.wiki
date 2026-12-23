@@ -1,6 +1,6 @@
 1. 연결하기
 
-<img width="972" height="700" alt="스크린샷 2026-12-23 092046" src="https://github.com/user-attachments/assets/c8f8d72c-2e6f-45c4-9b95-a1ec7c663648" />
+<img width="486" height="350" alt="스크린샷 2026-12-23 092046" src="https://github.com/user-attachments/assets/c8f8d72c-2e6f-45c4-9b95-a1ec7c663648" />
 
 앱플레이어와 1P 이미지 매크로를 실행한 다음 연결을 눌러 이미지 매크로가 앱플레이어를 인식할 수 있게 해야 합니다.
 
